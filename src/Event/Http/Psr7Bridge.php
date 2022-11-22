@@ -35,6 +35,7 @@ final class Psr7Bridge
             'QUERY_STRING' => $event->getQueryString(),
             'REQUEST_METHOD' => $event->getMethod(),
             'SERVER_NAME' => $event->getServerName(),
+            'SERVER_ADDR' => '127.0.0.1',
             'SERVER_PORT' => $event->getServerPort(),
             'SERVER_PROTOCOL' => $event->getProtocol(),
             'PATH_INFO' => $event->getPath(),
